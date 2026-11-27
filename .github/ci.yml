@@ -24,6 +24,14 @@ jobs:
           go-version-file: go.mod
           cache: true
 
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            gcc \
+            libgl1-mesa-dev \
+            xorg-dev
+
       - name: Verificação de formatação
         run: |
           files=$(gofmt -l .)
