@@ -1,6 +1,6 @@
 package util
 
 var (
-	Height = 600
-	Width  = 400
+	Height = 400
+	Width  = 600
 )
