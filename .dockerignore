@@ -1,0 +1,10 @@
+.git
+.aws
+.agents
+.codex
+.github
+dist
+build
+*.db
+*.sqlite
+*.sqlite3
