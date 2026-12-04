@@ -1,0 +1,9 @@
+services:
+  go:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: artifact
+    image: sure-video:latest
+    container_name: sure-video
+    restart: "no"
