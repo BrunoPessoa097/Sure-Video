@@ -7,13 +7,13 @@ Este documento estabelece as diretrizes de desenvolvimento, organização e cola
 
 ## Status das contribuições
 
-O Sure Video encontra-se em fase inicial de planejamento e desenvolvimento. Atualmente, o repositório é privado e o desenvolvimento está sob responsabilidade do proprietário do projeto.
+O Sure Video está em fase inicial de desenvolvimento. O repositório é público, mas o desenvolvimento está sob responsabilidade do titular do projeto. Contribuições externas precisam de aprovação prévia.
 
 As contribuições externas poderão ser abertas futuramente, conforme a evolução e a definição das diretrizes do projeto.
 
 ## Tecnologias utilizadas
 
-O desenvolvimento do Sure Video utiliza as seguintes tecnologias:
+O projeto adotou as seguintes tecnologias para sua implementação:
 
 - **Go:** linguagem principal.
 - **Fyne:** desenvolvimento da interface gráfica.
