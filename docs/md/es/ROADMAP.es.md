@@ -7,9 +7,9 @@ La hoja de ruta podrá actualizarse según las necesidades del proyecto y las de
 
 ## Estado actual
 
-**En planificación**
+**Desarrollo inicial**
 
-El proyecto se encuentra actualmente en la etapa de planificación y organización. Todavía no se ha implementado ninguna funcionalidad.
+Ya existe una ventana de escritorio básica con Fyne. Las funciones de gestión descritas en esta hoja de ruta todavía no se han implementado.
 
 ## Etapas de desarrollo
 
@@ -20,16 +20,16 @@ El proyecto se encuentra actualmente en la etapa de planificación y organizaci�
 - [x] Definición inicial del objetivo del proyecto.
 - [x] Preparación de la documentación inicial.
 - [ ] Definición de la arquitectura de la aplicación.
-- [ ] Organización de la estructura de directorios.
-- [ ] Configuración inicial del proyecto Go.
-- [ ] Configuración del entorno Fyne.
+- [x] Organización inicial de la estructura de directorios.
+- [x] Configuración inicial del proyecto Go.
+- [x] Configuración del entorno Fyne.
 - [ ] Configuración de SQLite.
 
 ### Fase 2 — Estructura principal
 
-- [ ] Implementación de la estructura inicial de la aplicación.
+- [x] Implementación de la estructura inicial de la aplicación.
 - [ ] Desarrollo de la navegación entre pantallas.
-- [ ] Creación de la interfaz principal.
+- [x] Creación de la ventana inicial de la interfaz.
 - [ ] Implementación del almacenamiento local.
 - [ ] Definición de componentes reutilizables.
 
