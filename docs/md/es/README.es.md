@@ -3,7 +3,7 @@
 
 **Sistema de gestión de equipos de filmación.**
 
-Sure de Vídeo es un proyecto de software libre que se encuentra actualmente en sus etapas iniciales de planificación y desarrollo. Su objetivo es facilitar la organización y gestión de equipos de producción audiovisual.
+Sure de Vídeo es un proyecto de software que se encuentra en sus primeras etapas de desarrollo. Su objetivo es facilitar la organización y gestión de equipos de producción audiovisual.
 
 El proyecto busca ofrecer una aplicación de escritorio sencilla y organizada para administrar personas, funciones, días de trabajo y escalas de los equipos de filmación.
 
@@ -11,9 +11,9 @@ El proyecto busca ofrecer una aplicación de escritorio sencilla y organizada pa
 
 Desarrollar una herramienta que facilite la organización de los equipos de producción audiovisual, centralizando la información y simplificando la gestión de las actividades.
 
-## Funcionalidades planificadas
+## Estado actual y funcionalidades planificadas
 
-El proyecto se encuentra en su etapa inicial de planificación. Las siguientes funcionalidades están previstas:
+Ya existe una ventana de escritorio básica con Fyne. Las siguientes funciones de gestión todavía están previstas:
 
 - [ ] Registro y gestión de personas.
 - [ ] Registro y gestión de funciones.
@@ -22,7 +22,7 @@ El proyecto se encuentra en su etapa inicial de planificación. Las siguientes f
 - [ ] Panel de control para visualizar la información.
 - [ ] Navegación entre los módulos de la aplicación.
 
-Las funcionalidades se implementarán gradualmente durante el desarrollo.
+Estas funciones se implementarán gradualmente durante el desarrollo.
 
 ## Tecnologías previstas
 
@@ -43,7 +43,7 @@ El funcionamiento será local y sin conexión a Internet, sin depender de servic
 
 ## Desarrollo
 
-El proyecto todavía no dispone de una versión funcional.
+Todavía no hay una versión publicada con las funciones de gestión previstas.
 
 Las instrucciones de instalación, compilación y uso se documentarán a medida que avance el desarrollo.
 
@@ -62,18 +62,18 @@ Las instrucciones de instalación, compilación y uso se documentarán a medida 
 
 ## Contribución
 
-¡Las contribuciones serán bienvenidas!
+Se agradecen las sugerencias y los informes de problemas. Los Pull Requests y las contribuciones externas requieren la aprobación previa del titular del proyecto.
 
-Las directrices para participar en el proyecto estarán disponibles en el archivo [CONTRIBUTING.md](CONTRIBUTING.md).
+Las directrices para participar en el proyecto se encuentran en [CONTRIBUTING.md](../../../CONTRIBUTING.md).
 
 ## Seguridad
 
-Para informar sobre posibles vulnerabilidades de seguridad, consulta [SECURITY.md](SECURITY.md).
+Para informar sobre posibles vulnerabilidades de seguridad, consulta [SECURITY.md](../../../SECURITY.md).
 
 ## Licencia
 
-La licencia del proyecto se definirá antes de su primera distribución pública.
+La licencia actual se describe en [LICENSE.md](../../../LICENSE.md) y se aplica hasta que se establezca oficialmente una licencia posterior.
 
 ## Estado del proyecto
 
-Sure de Vídeo se encuentra actualmente en sus etapas iniciales de planificación y desarrollo.
+Sure de Vídeo está en una etapa inicial de desarrollo. Ya existe una ventana básica; las funciones de gestión siguen planificadas.
