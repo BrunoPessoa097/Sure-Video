@@ -7,9 +7,9 @@ The roadmap may be updated according to project needs and decisions made during 
 
 ## Current Status
 
-<badge color="warning">Planning</badge>
+**Early development**
 
-The project is currently in the planning and organization stage. No features have been implemented yet.
+A basic desktop window using Fyne is in place. The management features listed in this roadmap have not been implemented yet.
 
 ## Development Stages
 
@@ -20,16 +20,16 @@ The project is currently in the planning and organization stage. No features hav
 - [x] Initial definition of the project objective.
 - [x] Preparation of the initial documentation.
 - [ ] Definition of the application architecture.
-- [ ] Organization of the directory structure.
-- [ ] Initial Go project configuration.
-- [ ] Fyne environment setup.
+- [x] Initial organization of the directory structure.
+- [x] Initial Go project configuration.
+- [x] Fyne environment setup.
 - [ ] SQLite configuration.
 
 ### Phase 2 — Core Structure
 
-- [ ] Implementation of the initial application structure.
+- [x] Implementation of the initial application structure.
 - [ ] Development of screen navigation.
-- [ ] Creation of the main interface.
+- [x] Creation of the initial interface window.
 - [ ] Implementation of local storage.
 - [ ] Definition of reusable components.
 
