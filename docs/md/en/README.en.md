@@ -3,7 +3,7 @@
 
 **Film Crew Management System.**
 
-Sure de Vídeo is an software project currently in its planning and early development stages. Its goal is to help organize and manage film production crews.
+Sure de Vídeo is a software project in its early development stages. Its goal is to help organize and manage film production crews.
 
 The project aims to provide a simple and organized desktop application for managing people, job roles, working days, and crew schedules.
 
@@ -11,9 +11,9 @@ The project aims to provide a simple and organized desktop application for manag
 
 To develop a tool that improves the organization of audiovisual production teams by centralizing information and simplifying activity management.
 
-## Planned Features
+## Current Status and Planned Features
 
-The project is currently in its initial planning stage. The following features are planned:
+A basic desktop window using Fyne is in place. The following management features are still planned:
 
 - [ ] People registration and management.
 - [ ] Job roles registration and management.
@@ -22,7 +22,7 @@ The project is currently in its initial planning stage. The following features a
 - [ ] Dashboard for information overview.
 - [ ] Navigation between application modules.
 
-Features will be implemented gradually throughout development.
+These features will be implemented gradually throughout development.
 
 ## Planned Technologies
 
@@ -43,7 +43,7 @@ The application is intended to operate locally and offline, without depending on
 
 ## Development
 
-The project does not yet have a functional release available.
+There is no published release with the planned management features yet.
 
 Installation, compilation, and usage instructions will be documented as development progresses.
 
@@ -62,18 +62,18 @@ Installation, compilation, and usage instructions will be documented as developm
 
 ## Contributing
 
-Contributions will be welcome!
+Suggestions and issue reports are welcome. Pull Requests and external contributions require prior approval from the project owner.
 
-Guidelines for participating in the project will be available in [CONTRIBUTING.md](CONTRIBUTING.md).
+Guidelines for participating in the project are in [CONTRIBUTING.md](../../../CONTRIBUTING.md).
 
 ## Security
 
-To report potential security vulnerabilities, please refer to [SECURITY.md](SECURITY.md).
+To report potential security vulnerabilities, please refer to [SECURITY.md](../../../SECURITY.md).
 
 ## License
 
-The project's license will be defined before its first public distribution.
+The current license is described in [LICENSE.md](../../../LICENSE.md) and applies until a later license is officially established.
 
 ## Project Status
 
-Sure de Vídeo is currently in its initial planning and development stages.
+Sure de Vídeo is in early development. A basic window is in place; the management features remain planned.

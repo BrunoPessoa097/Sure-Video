@@ -7,13 +7,13 @@ This document establishes the development, organization, and collaboration guide
 
 ## Contribution Status
 
-Sure Video is currently in its initial planning and development stages. The repository is private, and development is currently managed by the project owner.
+Sure Video is in its early development stage. The repository is public, but development is managed by the project owner. External contributions require prior approval.
 
 External contributions may be enabled in the future as the project evolves and its guidelines become established.
 
 ## Technologies
 
-Sure Video uses the following technologies:
+The project has selected the following technologies for implementation:
 
 - **Go:** primary programming language.
 - **Fyne:** graphical user interface development.

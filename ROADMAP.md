@@ -7,9 +7,9 @@ O roadmap poderá ser atualizado conforme as necessidades do projeto e as decis�
 
 ## Estado atual
 
-<badge color="warning">Em planejamento</badge>
+**Em desenvolvimento inicial**
 
-O projeto está em fase de planejamento e organização. Nenhuma funcionalidade foi implementada até o momento.
+Já existe uma janela desktop inicial em Fyne. As funcionalidades de gestão descritas neste roadmap ainda não foram implementadas.
 
 ## Etapas de desenvolvimento
 
@@ -20,16 +20,16 @@ O projeto está em fase de planejamento e organização. Nenhuma funcionalidade 
 - [x] Definição inicial do objetivo do projeto.
 - [x] Preparação da documentação inicial.
 - [ ] Definição da arquitetura da aplicação.
-- [ ] Organização da estrutura de diretórios.
-- [ ] Configuração inicial do projeto Go.
-- [ ] Configuração do ambiente Fyne.
+- [x] Organização inicial da estrutura de diretórios.
+- [x] Configuração inicial do projeto Go.
+- [x] Configuração do ambiente Fyne.
 - [ ] Configuração do SQLite.
 
 ### Fase 2 — Estrutura principal
 
-- [ ] Implementação da estrutura inicial da aplicação.
+- [x] Implementação da estrutura inicial da aplicação.
 - [ ] Desenvolvimento da navegação entre telas.
-- [ ] Criação da interface principal.
+- [x] Criação da janela inicial da interface.
 - [ ] Implementação do armazenamento local.
 - [ ] Definição dos componentes reutilizáveis.
 
