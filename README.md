@@ -11,9 +11,9 @@ A proposta é oferecer uma aplicação desktop simples e organizada para adminis
 
 Desenvolver uma ferramenta que facilite a organização das equipes de produção audiovisual, centralizando informações e simplificando o gerenciamento das atividades.
 
-## Funcionalidades planejadas
+## Estado atual e funcionalidades planejadas
 
-O projeto está em fase inicial de planejamento. As funcionalidades previstas incluem:
+Já existe uma janela desktop inicial em Fyne. Os recursos de gestão continuam planejados:
 
 - [ ] Cadastro e gerenciamento de pessoas.
 - [ ] Cadastro e gerenciamento de funções.
@@ -22,7 +22,7 @@ O projeto está em fase inicial de planejamento. As funcionalidades previstas in
 - [ ] Dashboard para visualização das informações.
 - [ ] Navegação entre os módulos da aplicação.
 
-As funcionalidades serão implementadas gradualmente durante o desenvolvimento.
+Esses recursos serão implementados gradualmente durante o desenvolvimento.
 
 ## Tecnologias previstas
 
@@ -43,7 +43,7 @@ O funcionamento será local e offline, sem dependência de serviços externos pa
 
 ## Desenvolvimento
 
-O projeto ainda não possui uma versão funcional disponibilizada.
+Ainda não há uma versão publicada com as funcionalidades de gestão previstas.
 
 As instruções de instalação, compilação e utilização serão documentadas conforme o desenvolvimento avançar.
 
@@ -62,9 +62,9 @@ As instruções de instalação, compilação e utilização serão documentadas
 
 ## Contribuição
 
-Contribuições serão bem-vindas!
+Sugestões e relatos de problemas são bem-vindos. Pull Requests e contribuições externas precisam de aprovação prévia do titular do projeto.
 
-As orientações para participação no desenvolvimento estarão disponíveis no arquivo [CONTRIBUTING.md](CONTRIBUTING.md).
+As orientações para participação no desenvolvimento estão no arquivo [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Segurança
 
@@ -72,8 +72,8 @@ Para comunicar possíveis vulnerabilidades, consulte [SECURITY.md](SECURITY.md).
 
 ## Licença
 
-A licença do projeto será definida antes da primeira distribuição pública.
+A licença atual está descrita em [LICENSE.md](LICENSE.md) e se aplica até que uma licença posterior seja oficialmente definida.
 
 ## Status do projeto
 
-O Sure de Vídeo encontra-se em fase inicial de desenvolvimento e planejamento.
+O Sure de Vídeo está em desenvolvimento inicial. A interface contém uma janela básica; os recursos de gestão ainda estão planejados.
